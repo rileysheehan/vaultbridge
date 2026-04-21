@@ -1,6 +1,6 @@
 {
   "name": "vaultbridge",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Obsidian vault settings migration tool",
   "type": "module",
   "bin": {
